@@ -1,0 +1,7 @@
+// 占位图片 - 1200x800 的纯色渐变
+export const placeholderGQ = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'%3E%3Cdefs%3E%3ClinearGradient id='grad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:rgb(99,102,241);stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:rgb(168,85,247);stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='800' fill='url(%23grad1)' /%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.9'%3EGQ Investment%3C/text%3E%3Ctext x='50%25' y='55%25' font-family='Arial' font-size='24' fill='white' text-anchor='middle' opacity='0.7'%3E国际化建设%3C/text%3E%3C/svg%3E`;
+
+export const placeholderGPW = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'%3E%3Cdefs%3E%3ClinearGradient id='grad2' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:rgb(168,85,247);stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:rgb(236,72,153);stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='800' fill='url(%23grad2)' /%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.9'%3EGPW Cooperation%3C/text%3E%3Ctext x='50%25' y='55%25' font-family='Arial' font-size='24' fill='white' text-anchor='middle' opacity='0.7'%3E合作与协同%3C/text%3E%3C/svg%3E`;
+
+// 占位视频 - 空白视频的 data URL（实际使用中应该替换为真实视频）
+export const placeholderVideo = "";
